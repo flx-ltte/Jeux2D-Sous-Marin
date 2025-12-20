@@ -19,9 +19,7 @@ Le joueur controle un sous-marin et doit survivre le plus longtemps possible en 
 
 - **Deplacement** : fleches directionnelles ou WASD  
 - **Tirer** : **Espace**
-
-> Il n'y a pas de menu pause dans le jeu.
-
+  
 ---
 
 ## 🧱 Technologies
